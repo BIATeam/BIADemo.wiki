@@ -8,14 +8,14 @@ This migration contains a major upgrade for Angular project. The angular version
 * The icon `chevron-down` is replaced by the icon `angle-down`.
 * Float label : All input text components support floating labels by adding (.p-float-label) to wrapper class.
 before
-```typescript
+```html
       <span class="md-inputfield">
         <input formControlName="name" type="text" pInputText maxlength="64" style ="width:100%"/>
         <label><span class="bia-star-mandatory">*</span>{{ 'airport.name' | translate }}</label>
       </span>
 ```
 after
-```typescript
+```html
       <span class="p-float-label">
         <input formControlName="name" type="text" pInputText maxlength="64" />
         <label><span class="bia-star-mandatory">*</span>{{ 'airport.name' | translate }}</label>
