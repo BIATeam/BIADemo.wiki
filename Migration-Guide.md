@@ -10,7 +10,7 @@ This migration contains a major upgrade for Angular project. The angular version
 before
 ```html
       <span class="md-inputfield">
-        <input formControlName="name" type="text" pInputText maxlength="64" style ="width:100%"/>
+        <input formControlName="name" type="text" pInputText maxlength="64" />
         <label><span class="bia-star-mandatory">*</span>{{ 'airport.name' | translate }}</label>
       </span>
 ```
