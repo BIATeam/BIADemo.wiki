@@ -1,7 +1,7 @@
 ## 3.4.2
 This migration contains a major upgrade for Angular project. The angular version upgrade from v9 to v12. This upgrade include the PrimeNg.
 
-### Breaking changes**
+### Breaking changes
 
 * Icon naming change:` ui-icon-xxx` is replaced by` pi pi-xxx` (_where xxx is the icon name_)
 * The icon `filter-list` is replaced by the icon `filter`.
@@ -22,7 +22,7 @@ after
       </span>
 ```
 
-### Actions**
+### Actions
 * Replace all `ui-icon`- by `pi pi-`
 * replace all `chevron-down` by `angle-down`.
 * Replace all `md-inputfield` by `p-float-label`.
