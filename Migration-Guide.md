@@ -24,6 +24,8 @@ after
 
 ### Actions**
 * Replace all `ui-icon`- by `pi pi-`
+* replace all `chevron-down` by `angle-down`.
+* Replace all `md-inputfield` by `p-float-label`.
 
 ## 3.4.0
 
