@@ -7,7 +7,7 @@ This migration contains a major upgrade for Angular project .
 **Breaking changes**
 
 * Icon naming change:` ui-icon-xxx` is replaced by` pi pi-xxx` (_where xxx is the icon name_)
-* `ui-icon-filter-list` is replaced by` pi-filter`
+* `filter-list` is replaced by `filter`
 
 **Actions**
 * Replace all `ui-icon`- by `pi pi-`
