@@ -2,7 +2,7 @@
 This migration contains a major upgrade for Angular project. The angular version upgrade from v9 to v12. This upgrade include the PrimeNg.
 
 ### Breaking changes
-
+* With PrimeNg, the main difference is, v10 uses p-* prefix for classes whereas older versions use ui-* 
 * Icon naming change:` ui-icon-xxx` is replaced by` pi pi-xxx` (_where xxx is the icon name_)
 * The icon `filter-list` is replaced by the icon `filter`.
 * The icon `chevron-down` is replaced by the icon `angle-down`.
@@ -22,11 +22,13 @@ after
       </span>
 ```
 
-### Actions
+### Developer actions
+Keep the same order listed bellow.
 * Replace in html and scss files all `ui-icon`- by `pi pi-`
 * replace in html and scss files all `chevron-down` by `angle-down`.
 * Replace in html and scss files all `md-inputfield` by `p-float-label`.
 * Replace in html and scss files all `ui-button-secondary` by `p-button-outlined`.
+* Replace in html and scss files all `ui-` prefix by `p-`.
 
 ## 3.4.0
 
