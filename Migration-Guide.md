@@ -28,7 +28,8 @@ after
 ### Developer actions
 Keep the same order listed bellow.
 * Replace in html and scss files all `ui-icon`- by `pi pi-`
-* replace in html and scss files all `chevron-down` by `angle-down`.
+* Replace in html and scss files all `chevron-down` by `angle-down`.
+* Replace in html and scss files all `filter-list` by `filter`.
 * Replace in html and scss files all `md-inputfield` by `p-float-label`.
 * Replace in html and scss files all `ui-button-secondary` by `p-button-outlined`.
 * Replace in html and scss files all `ui-` prefix by `p-`.
