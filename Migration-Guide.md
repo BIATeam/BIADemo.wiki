@@ -1,7 +1,9 @@
 ## 3.4.2
-This migration contains a major upgrade for Angular project. The angular version upgrade from v9 to v12. This upgrade include the PrimeNg.
+This migration contains a major upgrade for Angular project. The angular version upgrade from v9 to v12. included PrimeNg from v9 to v12.
 
-_See the [PrimeOne Migration](https://github.com/primefaces/primeng/wiki/PrimeOne-Migration) for more details._
+* Concerning Angular see [update guide](https://update.angular.io/?l=3&v=9.1-12.0) for more details.
+* Concerning PrimeNg see the [PrimeOne Migration](https://github.com/primefaces/primeng/wiki/PrimeOne-Migration) for more details.
+
 ### Breaking changes
 * With PrimeNg, the main difference is, v10 uses p-* prefix for classes whereas older versions use ui-* 
 * Icon naming change:` ui-icon-xxx` is replaced by` pi pi-xxx` (_where xxx is the icon name_)
