@@ -1,1 +1,2 @@
-Welcome to the BIADemo wiki!
+## Documentation
+- [Open Documentation site](https://biateam.github.io/BIADocs/)
