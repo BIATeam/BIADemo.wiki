@@ -24,6 +24,8 @@ after
         <label><span class="bia-star-mandatory">*</span>{{ 'airport.name' | translate }}</label>
       </span>
 ```
+* PrimeNg traduction
+Now the traduction use the same json file. So there is a "primeng" element into the I18N json files. 
 
 ### Developer actions
 Keep the same order listed bellow.
